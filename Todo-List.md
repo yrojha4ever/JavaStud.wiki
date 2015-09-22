@@ -5,5 +5,7 @@ Things I need to improve in slide:
 
 Teach POJO concept after constructor.
 
-2. 
+2. Missing try-with-catch in exception handling.
+3. Correction in Static Inner class. Add static inner method example first and then static class example.
+
 
